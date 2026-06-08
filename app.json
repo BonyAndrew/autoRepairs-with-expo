@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "BonyAuto",
+    "slug": "BonyAuto",
+    "version": "1.0.0",
+    "description": "BonyAuto - Gestion de Réparations Automobiles",
+    "orientation": "portrait",
+    "icon": "./assets/icons/image.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/icons/image.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.bonyauto",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icons/image.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/icons/image.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7d45151e-cd60-436e-8e33-6c7ec49c15b8"
+      }
+    }
+  }
+}
